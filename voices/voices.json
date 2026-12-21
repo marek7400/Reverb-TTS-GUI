@@ -1,0 +1,15 @@
+{
+  "gosztyła": {
+    "file": "gosztyla.wav",
+    "transcript": "Nie sprawdziły się mroczne proroctwa hiliastów przepowiadających nadejście końca dość precyzyjnie na rok, mianowicie tysiąc czterysta dwudziesty miesiąc luty."
+  },
+  "marusia": {
+    "file": "marusia.wav",
+    "transcript": "Sonia, gdzie to? Sonia, napisz mi list. Soniczka, no teraz już napisz. Janek, kula złamała."
+  },
+  "Londo Mollari": {
+    "file": "Londo_Mollari.wav",
+    "transcript": "I want you to go to G’Kar and tell him that Na'Toth is alive, that she has been taken prisoner and is being kept in a cell beneath the building that once housed their ruling body, the Kha'Ri. G’Kar is the last of the Kha'Ri still free.",
+    "language": "pl"
+  }
+}
